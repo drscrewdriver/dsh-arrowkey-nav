@@ -94,5 +94,16 @@
     "@deepseek-ai/dsh-api-workspace-controller": ">=0.1.0-rc.2 <0.4.0-0",
     "@deepseek-ai/dsh-client-ui-workspace": ">=0.1.0-rc.2 <0.4.0-0"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-api-session-controller": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-api-workspace-controller": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-workspace": {
+      "optional": true
+    }
+  }
 }
