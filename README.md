@@ -141,7 +141,7 @@ npm run build       # regenerate lib/client.js after editing src/client
   has already moved, and a missing row must never turn into a wrong one.
 - **Snapshot fields are pre-stable.** `sessions` and `workspaces` snapshot shapes are
   pre-stable — the tested host releases are the cells listed above, gated by the `engines.dsh` range
-  (`engines.dsh: >=0.1.0-rc.2 <0.3.0-0`).
+  (`engines.dsh: >=0.1.0-rc.2 <0.4.0-0`).
   If a dsh upgrade changes them, `src/client/navigate.ts` and
   `src/client/apply.ts` are the only files to revisit; a host that exposes
   neither switching API leaves the plugin inert rather than failing the page.

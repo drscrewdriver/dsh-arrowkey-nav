@@ -125,7 +125,7 @@ npm run build       # regenerate lib/client.js after editing src/client
 - **スクロールはベストエフォートです。** 検索の失敗はすべて握りつぶされます:
   選択は既に移動しており、行が見つからないことが誤った行になることは決して
   あってはならないからです。
-- **スナップショットフィールドは安定前です。** `sessions` と `workspaces` のスナップショット形状は安定前であり、検証済みホストバージョンは `engines.dsh` レンジのとおり（`engines.dsh: >=0.1.0-rc.2 <0.3.0-0`）。dsh のアップグレードでこれらが変わった場合に見直すファイルは `src/client/navigate.ts` と `src/client/apply.ts` だけです。どちらの切替 API も持たないホストでは、ページを失敗させる代わりにプラグインは不活性のままです。
+- **スナップショットフィールドは安定前です。** `sessions` と `workspaces` のスナップショット形状は安定前であり、検証済みホストバージョンは `engines.dsh` レンジのとおり（`engines.dsh: >=0.1.0-rc.2 <0.4.0-0`）。dsh のアップグレードでこれらが変わった場合に見直すファイルは `src/client/navigate.ts` と `src/client/apply.ts` だけです。どちらの切替 API も持たないホストでは、ページを失敗させる代わりにプラグインは不活性のままです。
 
 ## レイアウト
 

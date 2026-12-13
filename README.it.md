@@ -130,7 +130,7 @@ punta `DSH_TYPESCRIPT` a una directory di modulo `typescript` esistente.
   diventare quella sbagliata.
 - **I campi degli snapshot sono pre-stabili.** Le forme degli snapshot `sessions`
   e `workspaces` non sono ancora stabilizzate — le versioni dell'host verificate sono esattamente la
-  intervallo `engines.dsh` (`engines.dsh: >=0.1.0-rc.2 <0.3.0-0`). Se un aggiornamento di dsh li
+  intervallo `engines.dsh` (`engines.dsh: >=0.1.0-rc.2 <0.4.0-0`). Se un aggiornamento di dsh li
   cambia, `src/client/navigate.ts` e `src/client/apply.ts` sono gli unici file
   da rivedere; un host senza nessuna API di commutazione lascia il plugin inerte invece di far
   fallire la pagina.

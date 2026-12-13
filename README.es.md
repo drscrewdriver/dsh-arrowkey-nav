@@ -129,7 +129,7 @@ apunta `DSH_TYPESCRIPT` a un directorio de módulo `typescript` existente.
   una equivocada.
 - **Los campos de instantánea aún no son estables (pre-stable).** Las formas de
   las instantáneas de `sessions` y `workspaces` aún no son estables — las versiones de host probadas son exactamente la
-  rango de `engines.dsh` (`engines.dsh: >=0.1.0-rc.2 <0.3.0-0`). Si una
+  rango de `engines.dsh` (`engines.dsh: >=0.1.0-rc.2 <0.4.0-0`). Si una
   actualización de dsh los cambia, `src/client/navigate.ts` y
   `src/client/apply.ts` son los únicos archivos que revisar; un host sin ninguna API de conmutación deja el plugin inerte
   en lugar de hacer fallar la página.

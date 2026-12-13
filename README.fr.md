@@ -133,7 +133,7 @@ existant.
   en une mauvaise.
 - **Les champs d'instantané sont pré-stables.** Les formes des instantanés
   `sessions` et `workspaces` ne sont pas encore stabilisées — les versions d'hôte testées sont exactement la
-  plage `engines.dsh` (`engines.dsh: >=0.1.0-rc.2 <0.3.0-0`). Si une mise à niveau de
+  plage `engines.dsh` (`engines.dsh: >=0.1.0-rc.2 <0.4.0-0`). Si une mise à niveau de
   dsh les modifie, `src/client/navigate.ts` et `src/client/apply.ts` sont les
   seuls fichiers à revoir ; un hôte sans aucune API de commutation laisse le plugin inerte plutôt
   que de faire échouer la page.

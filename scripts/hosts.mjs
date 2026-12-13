@@ -18,6 +18,7 @@ export const supportedHosts = Object.freeze([
   '0.1.5-rc.1', '0.1.5-rc.2', '0.1.5-rc.3',
   '0.1.7-rc.1', '0.1.7-rc.2',
   '0.2.0-rc.1', '0.2.0-rc.2', '0.2.1-rc.1', '0.2.1-rc.2', '0.2.1-rc.3', '0.2.1-rc.4', '0.2.1-rc.5', '0.2.2-rc.1', // 2026-10-18 补票：rc.2（34/34 peer 逐包 npm 在版，声明面）；2026-10-28 补票：rc.4（纯修复车，契约面零 diff）；2026-11-06 补票：0.2.2-rc.1（纯 bump，latest 切换）
+  '0.3.0-alpha.1', '0.3.0-rc.1',
 ]);
 
 /**
@@ -51,14 +52,14 @@ export const supportedHosts = Object.freeze([
 export const peerRange = (() => {
   const floor = supportedHosts[0];
   const [newestMajor, newestMinor] = supportedHosts[supportedHosts.length - 1].split('.');
-  // Ceiling = one minor past the newest verified cell (0.2.x → <0.3.0-0), so the
+  // Ceiling = one minor past the newest verified cell (0.3.x → <0.4.0-0), so the
   // range covers the whole 0.1.x/0.2.x span without claiming an unverified line.
   //
   // The `-0` suffix is load-bearing: under `includePrerelease: true` a bare
-  // `<0.3.0` still admits `0.3.0-rc.1` (a prerelease sorts BELOW its release),
+  // `<0.4.0` still admits `0.4.0-rc.1` (a prerelease sorts BELOW its release),
   // which would silently declare support for the next, unverified host line.
-  // `<0.3.0-0` is the lowest possible 0.3.0 prerelease, so it excludes the whole
-  // 0.3.0-* band while keeping every 0.2.x cell inside.
+  // `<0.4.0-0` is the lowest possible 0.4.0 prerelease, so it excludes the whole
+  // 0.4.0-* band while keeping every 0.3.0 cell inside.
   return `>=${floor} <${newestMajor}.${Number(newestMinor) + 1}.0-0`;
 })();
 
