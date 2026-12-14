@@ -1,6 +1,6 @@
 {
   "name": "dsh-arrowkey-nav",
-  "version": "0.5.16-rc.1",
+  "version": "0.5.16",
   "publishConfig": {
     "registry": "https://registry.npmjs.org",
     "access": "public",
