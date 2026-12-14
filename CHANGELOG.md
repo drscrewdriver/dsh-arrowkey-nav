@@ -2,7 +2,7 @@
 
 0.5.5: host enumeration addendum for DSH 0.2.1-rc.3 (declaration-only bump; contract plane zero diff).
 
-## 0.5.16 — 2026-12-13
+## 0.5.17-rc.1 — 2026-12-13
 
 - 依赖上界放开：engines.dsh 抬到 <0.4.0-0（宿主 0.3.0-rc.1 可直接装载）。
 - 纯声明面变更，工具契约、参数与输出 schema 均未改动。
