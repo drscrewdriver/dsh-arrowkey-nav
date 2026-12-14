@@ -2,7 +2,7 @@
 # @bdd-anchor: inject
 # @bdd-anchor: PluginContext
 # @bdd-anchor: apply
-# @bdd-hash: ef61350baeda
+# @bdd-hash: 40ff2da4b536
 
 Feature: client/index
   作为本仓维护者
