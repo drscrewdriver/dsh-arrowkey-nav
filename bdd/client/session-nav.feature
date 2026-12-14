@@ -4,7 +4,7 @@
 # @bdd-anchor: rowLabels
 # @bdd-anchor: visiblePlaceholders
 # @bdd-anchor: handleArrowKey
-# @bdd-hash: 9bedbd618071
+# @bdd-hash: 9831690b5df8
 
 Feature: client/session-nav
   作为本仓维护者

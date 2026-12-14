@@ -5,7 +5,7 @@
 # @bdd-anchor: displayOrder
 # @bdd-anchor: scrollToRow
 # @bdd-anchor: composerHadFocus
-# @bdd-hash: bdd5da9996bd
+# @bdd-hash: 15067467c83d
 
 Feature: client/dom
   作为本仓维护者

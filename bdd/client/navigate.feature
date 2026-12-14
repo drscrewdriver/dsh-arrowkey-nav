@@ -5,7 +5,7 @@
 # @bdd-anchor: HostSessionListSnapshot
 # @bdd-anchor: SessionListSnapshot
 # @bdd-anchor: WorkspaceView
-# @bdd-hash: 1afa306d0c36
+# @bdd-hash: 6d2be609b2ab
 
 Feature: client/navigate
   作为本仓维护者
