@@ -44,7 +44,7 @@
       "rcVersion": "0.5.13-rc.1",
       "type": "B",
       "published": {
-        "rc": false,
+        "rc": true,
         "release": false
       }
     },
