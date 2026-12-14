@@ -64,7 +64,7 @@
     "lint": "eslint .",
     "hosts:check": "node scripts/sync-hosts.mjs",
     "hosts:write": "node scripts/sync-hosts.mjs --write",
-    "test": "node --experimental-strip-types --no-warnings --test tests/navigate.test.ts tests/guard.test.ts tests/display-order.test.ts tests/bundle.test.ts tests/constants.test.ts tests/client-index.test.ts && node scripts/check-bdd-anchors.mjs",
+    "test": "node --experimental-strip-types --no-warnings --test tests/navigate.test.ts tests/guard.test.ts tests/display-order.test.ts tests/bundle.test.ts tests/constants.test.ts tests/client-index.test.ts tests/index.test.ts && node scripts/check-bdd-anchors.mjs",
     "bdd:gen": "node scripts/gen-bdd-shadow.mjs --write",
     "bdd:check": "node scripts/gen-bdd-shadow.mjs --check",
     "test:shadow": "node scripts/test-shadow.mjs --check"
