@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.19 — 2026-12-29
+
+- peerDependenciesMeta 块移除：三个宿主 peer（dsh-api-session-controller / dsh-api-workspace-controller / dsh-client-ui-workspace）改为必需，与 dsh.client.inject 声明一致。
+- engines.dsh 与 peerDependencies 上界抬到 <0.5.0-0（覆盖 0.4.0 线各 tag）。
+- hosts 枚举同步 0.4.0 线（hosts:write 再生 dsh.plugin.json/README/peer；hosts:check 退出 0）。
+- 纯声明面变更：工具契约、参数与输出 schema 均未改动；typecheck/lint/test/build/bdd:check 全过。
+
 0.5.5: host enumeration addendum for DSH 0.2.1-rc.3 (declaration-only bump; contract plane zero diff).
 
 ## 0.5.18 — 2026-12-13
